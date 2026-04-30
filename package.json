@@ -13,17 +13,17 @@
     "next": "16.2.4",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "viem": "^2.21.54",
-    "wagmi": "^2.14.5"
+    "viem": "^2.48.4",
+    "wagmi": "^2.19.5"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "4.2.4",
-    "@types/node": "20.19.39",
-    "@types/react": "19.2.14",
-    "@types/react-dom": "19.2.3",
-    "eslint": "9.39.4",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
     "eslint-config-next": "16.2.4",
-    "tailwindcss": "4.2.4",
-    "typescript": "5.9.3"
+    "tailwindcss": "^4",
+    "typescript": "^5"
   }
 }
